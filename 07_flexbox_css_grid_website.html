@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flexbox and CSS Grid Website</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+        }
+
+        header {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            background-color: lightblue;
+            padding: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .main {
+            background-color: lightgray;
+            padding: 20px;
+        }
+        .sidebar {
+            background-color: lightyellow;
+            padding: 20px;
+        }
+        footer {
+            background-color: blue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Website</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+    <div class="container">
+        <div class="main">
+            <h2>Main Content</h2>
+            <p>Welcome to my website.</p>
+            <p>This website uses CSS Grid and Flexbox.</p>
+        </div>
+
+        <div class="sidebar">
+            <h2>Sidebar</h2>
+            <p>This is the sidebar section.</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Copyright 2026 My Website</p>
+    </footer>
+</body>
+</html>
